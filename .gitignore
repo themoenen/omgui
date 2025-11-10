@@ -1,0 +1,36 @@
+# System artifacts
+.DS_Store
+
+# Python build artifacts
+__pycache__/
+.ipynb_checkpoints/
+/build/
+/dist/
+
+# Package distribution files
+**/client/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Secret files
+.env
+
+# Library files
+dump.rdb
+
+# Ignore test files except when in tests/ dir
+test*
+!tests/
+!tests/**/*
+tests/**/.DS_Store
+tests/**/__pycache__/
+tests/**/.ipynb_checkpoints/
+
+# Ignore auto-generated files
+README-pypi.md
+
+# Ignore other
+todo.txt
